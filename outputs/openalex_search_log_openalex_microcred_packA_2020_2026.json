@@ -1,0 +1,56 @@
+{
+  "retrieved_at_utc": "2026-01-23T20:47:26+00:00",
+  "queries": [
+    {
+      "query": "microcredential online higher education",
+      "openalex_total_hits": 354,
+      "retrieved_unique": 250
+    },
+    {
+      "query": "micro-credential online university",
+      "openalex_total_hits": 922,
+      "retrieved_unique": 250
+    },
+    {
+      "query": "microcredential graduate postgraduate",
+      "openalex_total_hits": 59,
+      "retrieved_unique": 17
+    },
+    {
+      "query": "stackable credential microcredential credit university",
+      "openalex_total_hits": 70,
+      "retrieved_unique": 17
+    },
+    {
+      "query": "digital badge higher education online",
+      "openalex_total_hits": 4352,
+      "retrieved_unique": 250
+    },
+    {
+      "query": "open badge higher education online",
+      "openalex_total_hits": 4693,
+      "retrieved_unique": 250
+    },
+    {
+      "query": "quality assurance microcredential higher education",
+      "openalex_total_hits": 124,
+      "retrieved_unique": 24
+    },
+    {
+      "query": "employer recognition microcredential higher education",
+      "openalex_total_hits": 140,
+      "retrieved_unique": 16
+    },
+    {
+      "query": "micromasters edX credit university",
+      "openalex_total_hits": 23,
+      "retrieved_unique": 14
+    }
+  ],
+  "filters": "from_publication_date:2020-01-01,to_publication_date:2026-12-31,language:en,type:article",
+  "per_page": 200,
+  "max_records": 20000,
+  "max_per_query": 250,
+  "total_unique_retrieved": 1088,
+  "notes": "OpenAlex API retrieval. This corpus is intended for transparent screening. If you also use licensed databases, store their exports in data/raw/ and re-run scripts/01_ingest_records.py to merge sources."
+}

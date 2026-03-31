@@ -1,0 +1,23 @@
+{
+  "ran_at_utc": "2026-01-23T22:30:54+00:00",
+  "screening_file": "outputs/title_abstract_screening.csv",
+  "backup": null,
+  "candidate_policy": "not_exclude",
+  "n_candidates": 2150,
+  "selection": {
+    "target_n": 2150,
+    "top_pct": 1.0,
+    "top_n": null,
+    "stratify_by": null,
+    "min_per_stratum": 0,
+    "max_per_stratum": null,
+    "rank_metric": "mean_minus_std",
+    "std_weight": 0.5
+  },
+  "quotas": {},
+  "outputs": {
+    "core_csv": "outputs/core_analytic_set.csv",
+    "record_ids": "outputs/core_analytic_set_record_ids.txt"
+  },
+  "notes": "Analytic set = all deduplicated records retained for annotation-only evidence mapping."
+}

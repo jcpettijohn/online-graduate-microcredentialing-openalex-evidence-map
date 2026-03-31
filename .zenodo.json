@@ -1,0 +1,22 @@
+{
+  "title": "Online graduate micro-credentialing evidence-map pipeline (OpenAlex)",
+  "upload_type": "software",
+  "description": "Reproducible pipeline and archived run artifacts for an OpenAlex evidence map of online graduate micro-credentialing, including retrieval logs, deduplicated data, annotation-only seedless triage outputs, manuscript tables/figures, theme-model outputs, and supplementary audit materials.",
+  "creators": [
+    {
+      "name": "Pettijohn, Justin C.",
+      "affiliation": "University of Illinois Urbana-Champaign",
+      "orcid": ""
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "OpenAlex",
+    "evidence mapping",
+    "micro-credentials",
+    "graduate education",
+    "online learning",
+    "weak supervision"
+  ],
+  "access_right": "open"
+}

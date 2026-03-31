@@ -1,0 +1,14 @@
+id,polarity,rule_family,representative_patterns,weight,activation_logic
+P1,Positive,Core credential lexicon,micro-credential; microcredential; micro credential; microcredentials; digital badge(s); open badge(s); digital credential(s); credentialing; badging; microcredentialing; micromaster; micro-master,+4,Activate once if any pattern is present in the title or abstract.
+P2,Positive,Higher-education / graduate context,higher education; university; universities; college; graduate; postgraduate; master's; masters; faculty development; educator preparation; continuing education; professional education,+2,Activate once if any pattern is present in the title or abstract.
+P3,Positive,Online / delivery context,online; online learning; distance; distance education; remote; virtual; e-learning; elearning; MOOC; open online; online course(s),+2,Activate once if any pattern is present in the title or abstract.
+P4,Positive,Pathway / credit / governance,stackable; stackability; pathway; pathways; articulation; credit-bearing; credit recognition; advanced standing; certificate; program; curriculum; competency-based; lifelong learning,+2,Activate once if any pattern is present in the title or abstract.
+P5,Positive,Recognition / verification / employer,employer; employability; recognition; credential value; verification; verifiable; metadata; interoperability; wallet; registry; blockchain,+2,Activate once if any pattern is present in the title or abstract.
+N1,Penalty,Technical ambiguity,internet of things; IoT; authentication; cloud; network; cybersecurity; computer security; distributed systems; smart contract,-3 / -1,Apply at -3 when no core credential cue is present; apply at -1 when a core credential cue is also present.
+N2,Penalty,Biomedical / public-health ambiguity,COVID; pandemic; public health; health care; nursing; mental health; medicine; medical education; patient; clinical,-3 / -1,Apply at -3 when no core credential cue is present; apply at -1 when a core credential cue is also present.
+F1,Flag,Metadata sparsity,missing abstract; very short abstract; title only,0,Flag uncertain unless at least two positive families are active.
+T1,Threshold,Banding rule,score ≥ 8,—,Assign high-confidence relevant.
+T2,Threshold,Banding rule,score 5–7,—,Assign probable relevant.
+T3,Threshold,Banding rule,score 2–4,—,Assign peripheral/uncertain.
+T4,Threshold,Banding rule,score ≤ 1,—,Assign low-relevance/noise.
+T5,Threshold,Uncertainty rule,positive and penalty evidence co-occur,—,Flag uncertain for review and possible sensitivity analysis.

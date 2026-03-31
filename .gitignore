@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+__MACOSX/
+archive/
+*.bak
+*.bak_*
+*.xlsx

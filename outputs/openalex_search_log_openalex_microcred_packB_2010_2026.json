@@ -1,0 +1,56 @@
+{
+  "retrieved_at_utc": "2026-01-23T20:47:51+00:00",
+  "queries": [
+    {
+      "query": "digital credential higher education",
+      "openalex_total_hits": 3917,
+      "retrieved_unique": 250
+    },
+    {
+      "query": "open badges higher education",
+      "openalex_total_hits": 11051,
+      "retrieved_unique": 250
+    },
+    {
+      "query": "microcredential higher education policy governance",
+      "openalex_total_hits": 66,
+      "retrieved_unique": 58
+    },
+    {
+      "query": "stackable credentials higher education pathways",
+      "openalex_total_hits": 615,
+      "retrieved_unique": 250
+    },
+    {
+      "query": "short courses credential higher education",
+      "openalex_total_hits": 5135,
+      "retrieved_unique": 250
+    },
+    {
+      "query": "MOOC credential credit recognition university",
+      "openalex_total_hits": 182,
+      "retrieved_unique": 116
+    },
+    {
+      "query": "competency based microcredential higher education",
+      "openalex_total_hits": 297,
+      "retrieved_unique": 169
+    },
+    {
+      "query": "lifelong learning microcredentials higher education",
+      "openalex_total_hits": 239,
+      "retrieved_unique": 47
+    },
+    {
+      "query": "credential interoperability standard digital badges",
+      "openalex_total_hits": 93,
+      "retrieved_unique": 57
+    }
+  ],
+  "filters": "from_publication_date:2010-01-01,to_publication_date:2026-12-31,language:en,type:article",
+  "per_page": 200,
+  "max_records": 25000,
+  "max_per_query": 250,
+  "total_unique_retrieved": 1447,
+  "notes": "OpenAlex API retrieval. This corpus is intended for transparent screening. If you also use licensed databases, store their exports in data/raw/ and re-run scripts/01_ingest_records.py to merge sources."
+}

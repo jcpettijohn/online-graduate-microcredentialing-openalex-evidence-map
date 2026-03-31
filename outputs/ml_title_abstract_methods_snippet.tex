@@ -1,0 +1,6 @@
+\
+% Auto-generated public-release methods note for annotation-only seedless triage.
+%
+% This paragraph is aligned to the archived run included in this repository.
+
+We used an auditable, seedless triage procedure to annotate title/abstract records for an evidence map rather than to exclude studies automatically. Transparent keyword- and phrase-based rule families were applied to assign provisional relevance cues, family activations, and additive weak-supervision scores. Those weak labels were used to train an ensemble of 5 lightweight text classifiers (TF--IDF features; logistic regression trained via stochastic gradient descent) that produced per-record inclusion probabilities and uncertainty estimates. For the archived manuscript build included in this repository, the inclusion and exclusion thresholds were intentionally set outside the feasible score range so that no records were auto-included or auto-excluded; all 2,150 deduplicated records were retained in the analytic set. The full audit trail is preserved in \texttt{outputs/title\_abstract\_screening.csv}, including weak-supervision labels, scores, matched rule groups, model scores, and decision provenance.

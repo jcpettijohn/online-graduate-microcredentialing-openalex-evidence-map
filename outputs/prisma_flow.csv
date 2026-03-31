@@ -1,0 +1,11 @@
+stage,metric,n
+Identification,Records identified (total),2535.0
+Deduplication,Duplicates removed,385.0
+Deduplication,Records after duplicates removed,2150.0
+Screening,Records screened (title/abstract),2150.0
+Screening,Records excluded (title/abstract),0.0
+Screening,Candidate pool remaining,2150.0
+Selection,Core analytic set,2150.0
+Full text,Full-text assessed,
+Full text,Full-text excluded,
+Included,Studies included,2150.0

@@ -1,0 +1,210 @@
+{
+  "ran_at_utc": "2026-01-23T22:30:49+00:00",
+  "screening_file": "outputs/title_abstract_screening.csv",
+  "mode": "seedless",
+  "training_source": "weak_supervision",
+  "thresholds": {
+    "include_threshold": 1.0,
+    "exclude_threshold": 0.0,
+    "ensemble_max_std": 0.12,
+    "resolve_uncertain": "maybe"
+  },
+  "training": {
+    "n_labeled": 445,
+    "n_positive": 195,
+    "n_negative": 250,
+    "tfidf": {
+      "max_features": 20000,
+      "min_df": 2,
+      "ngram_max": 2
+    },
+    "logreg": {
+      "n_epochs": 25,
+      "lr": 0.5,
+      "l2": 0.0005,
+      "seed": 42
+    },
+    "cv_metrics": {
+      "k": 5.0,
+      "precision_mean": 0.7462299202702172,
+      "recall_mean": 0.9195897753040609,
+      "f1_mean": 0.8205719757705833
+    },
+    "ensemble_models": 5
+  },
+  "autoscreening": {
+    "n_total": 2150,
+    "n_auto_included": 0,
+    "n_auto_excluded": 0,
+    "n_uncertain": 2150
+  },
+  "seedless_meta": {
+    "weak_label_counts": {
+      "include": 195,
+      "exclude": 1929,
+      "unknown": 26
+    },
+    "pseudo_training": {
+      "pos_n": 195,
+      "neg_n": 250,
+      "max_per_class": 250,
+      "min_per_class": 80,
+      "stratify_by": "source_query"
+    },
+    "weak_supervision_config": {
+      "he_context_terms": [
+        "higher education",
+        "university",
+        "universities",
+        "college",
+        "tertiary",
+        "postsecondary",
+        "graduate",
+        "postgraduate",
+        "masters",
+        "professional education",
+        "continuing education",
+        "adult education",
+        "online learning",
+        "distance education",
+        "e-learning",
+        "hybrid",
+        "MOOC"
+      ],
+      "ai_terms": [
+        "microcredential",
+        "micro-credential",
+        "micro credential",
+        "digital credential",
+        "digital credentials",
+        "digital badge",
+        "digital badges",
+        "open badge",
+        "open badges",
+        "stackable credential",
+        "stackable credentials",
+        "micromaster",
+        "micromasters",
+        "micro-master",
+        "nanodegree",
+        "nano degree",
+        "professional certificate",
+        "short course",
+        "short courses"
+      ],
+      "topic_groups": {
+        "pathways_stackability": [
+          "stackable",
+          "pathway",
+          "pathways",
+          "articulation",
+          "credit",
+          "credit-bearing",
+          "credit transfer",
+          "recognition of prior learning",
+          "prior learning",
+          "RPL",
+          "degree pathway"
+        ],
+        "quality_assurance": [
+          "quality assurance",
+          "accreditation",
+          "standards",
+          "qualification framework",
+          "credential framework",
+          "learning outcomes",
+          "benchmarking",
+          "assurance",
+          "QA"
+        ],
+        "employability_signaling": [
+          "employability",
+          "employer",
+          "employers",
+          "industry",
+          "workforce",
+          "labour market",
+          "labor market",
+          "career",
+          "job",
+          "skills",
+          "signaling",
+          "signalling",
+          "human capital",
+          "upskilling",
+          "reskilling"
+        ],
+        "assessment_verification": [
+          "assessment",
+          "credential verification",
+          "verification",
+          "validation",
+          "competency",
+          "competency-based",
+          "mastery",
+          "authentic assessment",
+          "proctoring",
+          "integrity"
+        ],
+        "equity_access": [
+          "equity",
+          "inclusion",
+          "access",
+          "affordability",
+          "widening participation",
+          "justice",
+          "underserved",
+          "social mobility"
+        ],
+        "platformization_partnerships": [
+          "platform",
+          "platforms",
+          "MOOC",
+          "Coursera",
+          "edX",
+          "FutureLearn",
+          "Udacity",
+          "vendor",
+          "partnership",
+          "industry partnership",
+          "marketplace"
+        ],
+        "policy_governance": [
+          "policy",
+          "governance",
+          "regulation",
+          "credential registry",
+          "interoperability",
+          "standards",
+          "assurance"
+        ]
+      },
+      "k12_terms": [
+        "k-12",
+        "k12",
+        "primary school",
+        "secondary school",
+        "high school",
+        "middle school"
+      ],
+      "technical_only_terms": [
+        "blockchain",
+        "distributed ledger",
+        "smart contract",
+        "cryptography",
+        "encryption",
+        "consensus algorithm"
+      ],
+      "medical_clinical_terms": [
+        "patient",
+        "clinical",
+        "diagnosis",
+        "radiology",
+        "hospital"
+      ],
+      "include_score_threshold": 5,
+      "exclude_score_threshold": 1
+    }
+  },
+  "notes": "Annotation-only seedless triage report for the evidence map. Thresholds were intentionally set so that no records were auto-included or auto-excluded; all deduplicated records were retained in the analytic set."
+}

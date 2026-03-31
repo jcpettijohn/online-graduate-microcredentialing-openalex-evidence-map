@@ -1,0 +1,47 @@
+{
+  "raw_dir": "/Users/corypettijohn/Documents_local/Manuscripts/OpenAlex STEM/mosaic_microcredential_pipeline/data/raw",
+  "files": [
+    {
+      "file": "openalex_microcred_packA_2020_2026.csv",
+      "rows": 1088,
+      "columns": [
+        "type",
+        "title",
+        "abstract",
+        "year",
+        "authors",
+        "doi",
+        "url",
+        "keywords",
+        "publication",
+        "source_query",
+        "openalex_id",
+        "cited_by_count",
+        "source_file",
+        "database",
+        "record_id"
+      ]
+    },
+    {
+      "file": "openalex_microcred_packB_2010_2026.csv",
+      "rows": 1447,
+      "columns": [
+        "type",
+        "title",
+        "abstract",
+        "year",
+        "authors",
+        "doi",
+        "url",
+        "keywords",
+        "publication",
+        "source_query",
+        "openalex_id",
+        "cited_by_count",
+        "source_file",
+        "database",
+        "record_id"
+      ]
+    }
+  ]
+}

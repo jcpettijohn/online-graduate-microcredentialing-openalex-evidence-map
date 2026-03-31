@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+title: "Online graduate micro-credentialing evidence-map pipeline (OpenAlex)"
+type: software
+authors:
+  - family-names: "Pettijohn"
+    given-names: "Justin C."
+    affiliation: "University of Illinois Urbana-Champaign"
+    email: "jcpettij@illinois.edu"
+version: "1.0.0"
+date-released: "2026-03-31"
+license: "MIT"
+repository-code: "https://github.com/<YOUR_GITHUB_USERNAME>/online-graduate-microcredentialing-openalex-evidence-map"
+abstract: "Reproducible pipeline and archived run artifacts for an OpenAlex evidence map of online graduate micro-credentialing, including retrieval logs, deduplicated data, annotation-only seedless triage outputs, manuscript tables/figures, and theme-model artifacts."
+keywords:
+  - OpenAlex
+  - evidence mapping
+  - micro-credentials
+  - graduate education
+  - online learning
+  - weak supervision

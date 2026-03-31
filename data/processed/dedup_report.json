@@ -1,0 +1,27 @@
+{
+  "input_records": 2535,
+  "deduped_records": 2150,
+  "duplicates_removed": 385,
+  "merges_by_stage": {
+    "openalex_id": 384,
+    "doi": 0,
+    "title_year": 1,
+    "fuzzy": 0
+  },
+  "config": {
+    "use_openalex_id": true,
+    "fuzzy_enabled": false,
+    "fuzzy_title_threshold": 95,
+    "max_year_difference_for_fuzzy_match": 1,
+    "fuzzy_block_token_count": 3,
+    "fuzzy_block_size_limit": 250,
+    "fuzzy_max_total_comparisons": 2500000
+  },
+  "fuzzy": {
+    "estimated_comparisons": 0,
+    "skipped_blocks": 0,
+    "skipped_reason": "",
+    "block_size_histogram_top": {}
+  },
+  "runtime_seconds": 2.281
+}

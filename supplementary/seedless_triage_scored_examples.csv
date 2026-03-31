@@ -1,0 +1,7 @@
+id,shortened_title_abstract_pattern,activated_families,score,band
+E1,Micro-credentials and soft skills in online education: employers’ perspective,P1; P3; P5,8,High-confidence relevant
+E2,Development and design of a micro-credentialing system for an educator preparation program,P1; P2; P4,8,High-confidence relevant
+E3,Digital badges for professional learning workshops in higher education,P1; P2,6,Probable relevant
+E4,Employer perceptions of digital badges and information-literacy skills,P1; P5,6,Probable relevant
+E5,Internet of Things authentication in cloud computing,N1,-3,Low-relevance/noise
+E6,Online nursing and public-health training during COVID-19,P3; N2,-1,Low-relevance/noise

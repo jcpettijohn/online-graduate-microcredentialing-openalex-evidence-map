@@ -1,0 +1,21 @@
+{
+  "run_generated_utc": "2026-01-23T22:31:06+00:00",
+  "identification": {
+    "records_identified_total": 2535
+  },
+  "deduplication": {
+    "duplicates_removed": 385,
+    "records_after_duplicates_removed": 2150
+  },
+  "screening": {
+    "records_screened_title_abstract": 2150,
+    "records_excluded_title_abstract": 0,
+    "records_remaining_candidate_pool": 2150,
+    "core_analytic_set": 2150
+  },
+  "full_text": {
+    "records_full_text_assessed": null,
+    "records_full_text_excluded": null,
+    "studies_included": 2150
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "n_deduped": 2150,
+  "n_core": 2150,
+  "core_by_year": {
+    "2010": 20,
+    "2011": 25,
+    "2012": 39,
+    "2013": 49,
+    "2014": 65,
+    "2015": 84,
+    "2016": 87,
+    "2017": 66,
+    "2018": 86,
+    "2019": 122,
+    "2020": 298,
+    "2021": 362,
+    "2022": 295,
+    "2023": 344,
+    "2024": 142,
+    "2025": 66
+  },
+  "core_by_query": {
+    "microcredential online higher education": 250,
+    "micro-credential online university": 250,
+    "digital badge higher education online": 250,
+    "open badge higher education online": 250,
+    "short courses credential higher education": 235,
+    "stackable credentials higher education pathways": 216,
+    "digital credential higher education": 187,
+    "open badges higher education": 181,
+    "MOOC credential credit recognition university": 93,
+    "credential interoperability standard digital badges": 51,
+    "competency based microcredential higher education": 50,
+    "lifelong learning microcredentials higher education": 25,
+    "microcredential higher education policy governance": 24,
+    "quality assurance microcredential higher education": 24,
+    "stackable credential microcredential credit university": 17,
+    "microcredential graduate postgraduate": 17,
+    "employer recognition microcredential higher education": 16,
+    "micromasters edX credit university": 14
+  },
+  "emap_2x2": {
+    "learningfirst_standalone": 139,
+    "signalfirst_standalone": 24,
+    "learningfirst_stackable": 1669,
+    "signalfirst_stackable": 318
+  }
+}

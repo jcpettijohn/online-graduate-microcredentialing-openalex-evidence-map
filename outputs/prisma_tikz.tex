@@ -1,0 +1,20 @@
+\begin{tikzpicture}[
+  node distance=1.2cm and 0.6cm,
+  box/.style={draw, rounded corners, align=center, text width=0.56\linewidth, inner sep=6pt},
+  side/.style={draw, rounded corners, align=left, text width=0.38\linewidth, inner sep=6pt},
+  arrow/.style={-{Stealth[length=2mm]}, thick}
+]
+\node (id) [box] {Records identified via OpenAlex\\(n = 2535)};
+\node (dedup) [box, below=of id] {Records after deduplication\\(n = 2150)};
+\node (ta) [box, below=of dedup] {Records screened (title/abstract)\\(n = 2150)};
+\node (core) [box, below=of ta] {Analytic set (all records retained)\\(n = 2150)};
+
+\node (dup) [side, right=of dedup] {Duplicates removed\\(n = 385)};
+\node (excl) [side, right=of ta] {Excluded at title/abstract\\(n = 0)};
+
+\draw [arrow] (id) -- (dedup);
+\draw [arrow] (dedup) -- (ta);
+\draw [arrow] (ta) -- (core);
+\draw [arrow] (dedup) -- (dup);
+\draw [arrow] (ta) -- (excl);
+\end{tikzpicture}

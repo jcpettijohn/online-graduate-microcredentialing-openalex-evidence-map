@@ -1,0 +1,263 @@
+# Configuration for the OpenAlex evidence-map pipeline
+# Study: Learning Pathways and Credential Signals in Online Graduate Micro-Credentialing
+# Public GitHub/Zenodo snapshot prepared: 2026-03-31
+#
+# Notes:
+# - The included archived raw exports preserve the executed retrieval windows used in the working
+#   directory snapshot: Pack A = 2020-2026, Pack B = 2010-2026.
+# - The analytic set retained all deduplicated records for annotation-only evidence mapping.
+#
+review:
+  name: 'Learning Pathways and Credential Signals in Online Graduate Micro-Credentialing:
+    An OpenAlex Evidence Map'
+  run_window:
+    start: '2026-01-23'
+    end: '2026-03-31'
+  publication_years:
+    start: 2010
+    end: 2026
+  databases:
+  - OpenAlex
+  core_boolean_search_string: (microcredential* OR "micro-credential*" OR "micro credential*"
+    OR "digital badge*" OR "open badge*" OR "digital credential*" OR "stackable credential*"
+    OR micromaster* OR "nano degree*" OR nanodegree* OR "professional certificate*"
+    OR "short course*" ) AND ("higher education" OR universit* OR college OR postsecondary
+    OR tertiary OR graduate OR postgraduate OR "professional education") AND (online
+    OR "online learning" OR "distance education" OR e-learning OR hybrid OR MOOC*)
+screening:
+  stages:
+  - title_abstract
+  decisions:
+    include: include
+    exclude: exclude
+    maybe: maybe
+  exclusion_reasons:
+    title_abstract:
+    - code: TA01
+      label: Not higher education / not postsecondary context
+    - code: TA02
+      label: Not about micro-credentials / digital credentials / badges
+    - code: TA03
+      label: Not clearly graduate/professional level and not transferable to graduate
+        micro-credentials
+    - code: TA04
+      label: Not online/distance/hybrid and not clearly applicable to online implementation
+    - code: TA05
+      label: Purely technical credential infrastructure (e.g., blockchain) without
+        learning/governance focus
+    - code: TA06
+      label: Not peer-reviewed / not eligible publication type
+    - code: TA99
+      label: Other (specify in notes)
+    full_text:
+    - code: FT01
+      label: Context mismatch after full text (not HE / not relevant to graduate/professional
+        micro-credentials)
+    - code: FT02
+      label: Micro-credentials mentioned but not a substantive focus
+    - code: FT03
+      label: Insufficient detail (opinion piece / commentary without substantive contribution)
+    - code: FT04
+      label: Non-English
+    - code: FT05
+      label: Cannot access full text
+    - code: FT99
+      label: Other (specify in notes)
+  inclusion_criteria:
+  - Peer-reviewed journal article or full conference paper
+  - English language
+  - Higher education / postsecondary context
+  - Substantive focus on micro-credentials/digital credentials/badges
+  - Relevant to online/distance/hybrid delivery and/or to governance/design issues
+    that shape online graduate micro-credentials
+  exclusion_criteria:
+  - K-12 only (unless concepts clearly transferable to higher education micro-credentials)
+  - Purely technical CS/IT papers (e.g., blockchain credentialing) without educational
+    governance/learning implications
+  - Non-peer-reviewed white papers
+  - Opinion pieces without substantive conceptual contribution
+deduplication:
+  fuzzy_title_threshold: 95
+  max_year_difference_for_fuzzy_match: 1
+ml_screening:
+  enabled: false
+  seed_size: 120
+  seed_pos_frac: 0.5
+  include_threshold: 0.85
+  exclude_threshold: 0.05
+  random_seed: 42
+  max_features: 20000
+  min_df: 2
+  ngram_max: 2
+  n_epochs: 25
+  learning_rate: 0.5
+  l2: 0.0005
+  audit_sample_size: 100
+weak_supervision:
+  enabled: true
+  include_score_threshold: 5
+  exclude_score_threshold: 1
+  weak_min_per_class: 80
+  weak_max_per_class: 250
+  ensemble_models: 5
+  ensemble_max_std: 0.12
+  resolve_uncertain: maybe
+  he_context_terms:
+  - higher education
+  - university
+  - universities
+  - college
+  - tertiary
+  - postsecondary
+  - graduate
+  - postgraduate
+  - masters
+  - professional education
+  - continuing education
+  - adult education
+  - online learning
+  - distance education
+  - e-learning
+  - hybrid
+  - MOOC
+  ai_terms:
+  - microcredential
+  - micro-credential
+  - micro credential
+  - digital credential
+  - digital credentials
+  - digital badge
+  - digital badges
+  - open badge
+  - open badges
+  - stackable credential
+  - stackable credentials
+  - micromaster
+  - micromasters
+  - micro-master
+  - nanodegree
+  - nano degree
+  - professional certificate
+  - short course
+  - short courses
+  topic_groups:
+    pathways_stackability:
+    - stackable
+    - pathway
+    - pathways
+    - articulation
+    - credit
+    - credit-bearing
+    - credit transfer
+    - recognition of prior learning
+    - prior learning
+    - RPL
+    - degree pathway
+    quality_assurance:
+    - quality assurance
+    - accreditation
+    - standards
+    - qualification framework
+    - credential framework
+    - learning outcomes
+    - benchmarking
+    - assurance
+    - QA
+    employability_signaling:
+    - employability
+    - employer
+    - employers
+    - industry
+    - workforce
+    - labour market
+    - labor market
+    - career
+    - job
+    - skills
+    - signaling
+    - signalling
+    - human capital
+    - upskilling
+    - reskilling
+    assessment_verification:
+    - assessment
+    - credential verification
+    - verification
+    - validation
+    - competency
+    - competency-based
+    - mastery
+    - authentic assessment
+    - proctoring
+    - integrity
+    equity_access:
+    - equity
+    - inclusion
+    - access
+    - affordability
+    - widening participation
+    - justice
+    - underserved
+    - social mobility
+    platformization_partnerships:
+    - platform
+    - platforms
+    - MOOC
+    - Coursera
+    - edX
+    - FutureLearn
+    - Udacity
+    - vendor
+    - partnership
+    - industry partnership
+    - marketplace
+    policy_governance:
+    - policy
+    - governance
+    - regulation
+    - credential registry
+    - interoperability
+    - standards
+    - assurance
+  k12_terms:
+  - k-12
+  - k12
+  - primary school
+  - secondary school
+  - high school
+  - middle school
+  technical_only_terms:
+  - blockchain
+  - distributed ledger
+  - smart contract
+  - cryptography
+  - encryption
+  - consensus algorithm
+  medical_clinical_terms:
+  - patient
+  - clinical
+  - diagnosis
+  - radiology
+  - hospital
+openalex:
+  query_packs:
+    microcred_online_grad_recent_2020_2026:
+    - microcredential online higher education
+    - micro-credential online university
+    - microcredential graduate postgraduate
+    - stackable credential microcredential credit university
+    - digital badge higher education online
+    - open badge higher education online
+    - quality assurance microcredential higher education
+    - employer recognition microcredential higher education
+    - micromasters edX credit university
+    microcred_ecosystem_baseline_2010_2026:
+    - digital credential higher education
+    - open badges higher education
+    - microcredential higher education policy governance
+    - stackable credentials higher education pathways
+    - short courses credential higher education
+    - MOOC credential credit recognition university
+    - competency based microcredential higher education
+    - lifelong learning microcredentials higher education
+    - credential interoperability standard digital badges
