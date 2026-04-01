@@ -1,0 +1,13 @@
+{
+  "analytic_set_n": 2150,
+  "typology_eligible_n": 281,
+  "typology_classifiable_n": 223,
+  "typology_unclassified_n": 58,
+  "classifiable_share_of_analytic_set": 0.1037,
+  "counts": {
+    "learning-first \u00d7 standalone": 75,
+    "learning-first \u00d7 stackable": 74,
+    "signal-first \u00d7 stackable": 57,
+    "signal-first \u00d7 standalone": 17
+  }
+}

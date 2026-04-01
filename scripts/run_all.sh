@@ -11,7 +11,7 @@ set -euo pipefail
 # - ingests and deduplicates the records
 # - computes seedless triage scores without auto-including or auto-excluding any records
 # - retains all deduplicated records in the analytic set
-# - regenerates PRISMA counts, manuscript figures/tables, and theme-model artifacts
+# - regenerates PRISMA counts, manuscript figures/tables, theme-model artifacts, and typology-validation artifacts
 
 MAILTO="${1:-}"
 if [[ -z "${MAILTO}" ]]; then
@@ -55,6 +55,8 @@ python3 scripts/04d_make_core_analytic_set.py \
 python3 scripts/06_compute_prisma.py --write_tikz
 python3 scripts/09_generate_manuscript_artifacts.py
 python3 scripts/10_theme_modeling.py --method nmf --n-themes 12
+python3 scripts/09b_generate_validated_typology.py
+python3 scripts/11_validate_typology.py
 
 echo ""
 echo "Done. See outputs/ for audit artifacts, figures, tables, and theme-model outputs."
