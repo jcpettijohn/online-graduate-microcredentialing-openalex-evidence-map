@@ -11,7 +11,8 @@ It was prepared from the uploaded working folder by removing unrelated submissio
 - normalized and deduplicated pipeline data
 - the annotation-only seedless triage sheet with per-record scores and rule activations
 - manuscript-ready figures and LaTeX tables
-- candidate-theme outputs and evidence-map typology assignments
+- candidate-theme outputs and validated evidence-map typology assignments
+- typology-validation scripts, audit sample files, and validation summary outputs
 - the manuscript PDF and Supplementary File S1
 - a minimal script set to rerun the workflow
 - `CITATION.cff` and `.zenodo.json` for GitHub/Zenodo release metadata
@@ -20,15 +21,18 @@ It was prepared from the uploaded working folder by removing unrelated submissio
 - Records retrieved: **2,535**
 - Duplicates removed: **385**
 - Deduplicated records retained in analytic set: **2,150**
-- Learning-first × Stackable: **1,669**
-- Signal-first × Stackable: **318**
-- Learning-first × Standalone: **139**
-- Signal-first × Standalone: **24**
+- Typology-eligible subset: **281**
+- Classifiable typology subset: **223**
+- Learning-first × Stackable: **74**
+- Signal-first × Stackable: **57**
+- Learning-first × Standalone: **75**
+- Signal-first × Standalone: **17**
+- Hand-coded typology audit sample: **100** records (full-quadrant agreement **80.0%**, Cohen's $\kappa = 0.73$)
 
 ## Repository layout
 - `scripts/` — minimal rerunnable pipeline
 - `data/` — archived raw and processed run artifacts
-- `outputs/` — audit artifacts, figures, tables, and theme-model outputs
+- `outputs/` — audit artifacts, figures, tables, theme-model outputs, and typology-validation summaries
 - `supplementary/` — Supplementary File S1 plus machine-readable rule tables
 - `manuscript/` — manuscript PDF
 - `docs/` — reproducibility guide, data dictionary, file manifest, FAQ, and release checklist
@@ -51,6 +55,8 @@ python3 scripts/04d_make_core_analytic_set.py --top-pct 1.0 --candidate-policy n
 python3 scripts/06_compute_prisma.py --write_tikz
 python3 scripts/09_generate_manuscript_artifacts.py
 python3 scripts/10_theme_modeling.py --method nmf --n-themes 12
+python3 scripts/09b_generate_validated_typology.py
+python3 scripts/11_validate_typology.py
 ```
 
 ### Re-run retrieval from OpenAlex

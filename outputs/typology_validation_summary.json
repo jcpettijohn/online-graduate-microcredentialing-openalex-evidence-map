@@ -1,0 +1,38 @@
+{
+  "sample_seed": 20260402,
+  "sample_n": 100,
+  "rule_quadrant_counts_in_sample": {
+    "learning-first \u00d7 standalone": 30,
+    "learning-first \u00d7 stackable": 30,
+    "signal-first \u00d7 stackable": 23,
+    "signal-first \u00d7 standalone": 17
+  },
+  "metrics": [
+    {
+      "comparison": "Purpose axis (learning-first vs. signal-first)",
+      "n": 100,
+      "agreement_percent": 85.0,
+      "cohen_kappa": 0.701
+    },
+    {
+      "comparison": "Structure axis (stackable vs. standalone)",
+      "n": 100,
+      "agreement_percent": 93.0,
+      "cohen_kappa": 0.859
+    },
+    {
+      "comparison": "Full quadrant",
+      "n": 100,
+      "agreement_percent": 80.0,
+      "cohen_kappa": 0.732
+    }
+  ],
+  "manual_confidence_counts": {
+    "medium": 72,
+    "low": 20,
+    "high": 8
+  },
+  "quadrant_disagreements_n": 20,
+  "purpose_disagreements_n": 15,
+  "structure_disagreements_n": 7
+}
